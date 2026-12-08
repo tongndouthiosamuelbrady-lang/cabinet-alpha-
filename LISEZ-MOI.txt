@@ -1,0 +1,16 @@
+CABINET DENTAIRE ALPHA — SITE VITRINE
+
+Contenu :
+- index.html : site complet (HTML, CSS et JavaScript intégrés)
+- assets/ : logo officiel et 7 photos fournies
+
+OUVRIR EN LOCAL : double-cliquer sur index.html.
+PUBLIER SUR NETLIFY : extraire le ZIP, puis glisser-déposer le dossier Cabinet-Dentaire-Alpha (celui qui contient index.html et assets) dans Netlify Drop.
+
+À VALIDER AVANT PUBLICATION :
+- Confirmer les deux numéros et leur disponibilité WhatsApp. Le bouton WhatsApp utilise le numéro +237 690 03 51 16.
+- Confirmer les horaires, notamment le dimanche.
+- Obtenir l'accord du cabinet et, si nécessaire, des personnes photographiées avant de publier les photos.
+- Confirmer que la liste des prestations et la présentation du praticien sont exactes.
+
+Les informations de localisation et horaires sont issues des informations publiques consultées en ligne. Les horaires peuvent changer : demander confirmation au cabinet.
